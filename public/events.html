@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events | Department Event Booking</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="events">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">DEPT</div>
+        <div>
+          <h1>Department Events</h1>
+          <p>Choose an event and reserve your seat today.</p>
+        </div>
+      </div>
+      <nav class="nav-bar">
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="book.html">Book Ticket</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login/Register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-intro">
+      <h2>Upcoming Department Events</h2>
+      <p>Browse seminars, workshops, and cultural events designed for students and staff.</p>
+      <div class="search-bar">
+        <input id="event-search" type="search" placeholder="Search events by name, category or venue" />
+        <button id="search-button" class="btn btn-secondary">Search</button>
+      </div>
+    </section>
+
+    <div id="events-grid" class="card-grid"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Department Event Booking Ticket System &copy; 2026</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
